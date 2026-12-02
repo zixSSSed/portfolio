@@ -8,7 +8,19 @@
       name="description"
       content="Делаю сайты, Telegram-ботов с ИИ, парсеры и автоматизацию. Демо-сайты открыты прямо на странице: их можно листать в окне."
     />
-    <meta name="theme-color" content="#ffd21f" />
+    <meta name="theme-color" content="#212529" />
+    <script>
+      // Тема ставится до отрисовки, чтобы страница не мигала: сохранённая, иначе по настройке системы
+      (function () {
+        var t = null;
+        try {
+          t = localStorage.getItem("theme");
+        } catch (e) {}
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.dataset.theme = t;
+        if (t === "light") document.querySelector('meta[name="theme-color"]').setAttribute("content", "#e9ecef");
+      })();
+    </script>
     <link rel="canonical" href="https://portfolio.zixsssed.online/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
@@ -35,8 +47,8 @@
         "sameAs": ["https://t.me/zixSSSed", "https://www.instagram.com/zixsssed/", "https://github.com/zixSSSed"]
       }
     </script>
-    <script type="module" crossorigin src="/assets/main-Bo4NsJlD.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-DrmWadAp.css">
+    <script type="module" crossorigin src="/assets/main-CbQEfg_9.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-C9TqUefD.css">
   </head>
   <body>
     <div id="root"></div>
